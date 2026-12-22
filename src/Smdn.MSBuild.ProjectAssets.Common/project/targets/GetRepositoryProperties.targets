@@ -25,7 +25,7 @@ SPDX-License-Identifier: MIT
 
     <Exec
       Command="$(GitCommandLineInterfacePath) rev-parse --git-dir"
-      Condition=" '$(GitCommandLineInterfacePath)' != '' and '$(RepositoryBranch)' == '' "
+      Condition=" '$(GitCommandLineInterfacePath)' != '' "
       ConsoleToMSBuild="true"
       IgnoreExitCode="true"
       StandardOutputImportance="Low"
