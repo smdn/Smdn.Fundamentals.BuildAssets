@@ -40,7 +40,7 @@ SPDX-License-Identifier: MIT
 
     <Exec
       Command="$(GitCommandLineInterfacePath) branch --show-current"
-      Condition=" '$(_IsInsideOfRepositoryTree)' == 'true' and '$(GitCommandLineInterfacePath)' != '' and '$(RepositoryBranch)' == '' "
+      Condition=" '$(_IsInsideOfRepositoryTree)' == 'true' and '$(RepositoryBranch)' == '' "
       ConsoleToMSBuild="true"
       EchoOff="true"
       StandardOutputImportance="Low"
@@ -50,7 +50,7 @@ SPDX-License-Identifier: MIT
 
     <Exec
       Command="$(GitCommandLineInterfacePath) rev-parse HEAD"
-      Condition=" '$(_IsInsideOfRepositoryTree)' == 'true' and '$(GitCommandLineInterfacePath)' != '' and '$(RepositoryCommit)' == '' "
+      Condition=" '$(_IsInsideOfRepositoryTree)' == 'true' and '$(RepositoryCommit)' == '' "
       ConsoleToMSBuild="true"
       EchoOff="true"
       StandardOutputImportance="Low"
